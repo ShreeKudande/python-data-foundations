@@ -1,6 +1,4 @@
-num = int(input("Enter the Number : "))
-fact = 1
-for i in range(num, 0, -1):
-    fact*=i
+class car:
+    brand = "Toyota"
 
-print(fact)
+print(car.brand)
