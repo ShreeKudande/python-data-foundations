@@ -1,0 +1,62 @@
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.env
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# Test cache
+.cache/
+
+# Checkpoints and model files
+checkpoints/
+*.ckpt
+*.pth
+*.pt
+*.h5
+*.onnx
+*.tflite
+*.meta
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Data and outputs
+data/
+*.csv
+*.zip
+
+# Compiled objects
+*.class
+*.out
